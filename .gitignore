@@ -1,0 +1,31 @@
+# Build outputs
+bin/
+obj/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+*.sln.docstates
+.idea/
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Test results
+TestResults/
+*.TestResults/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Publish folder
+publish/
